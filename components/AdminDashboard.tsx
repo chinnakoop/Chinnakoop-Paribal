@@ -231,6 +231,7 @@ export default function AdminDashboard() {
             <GlobalSearch onNavigate={(setId, eqId) => { setTab('equipment'); setActiveSetId(setId); fetchEquipment(setId, eqId) }} />
           </div>
           <div className="flex items-center gap-2 shrink-0">
+            <button onClick={() => router.push('/income-ideas')} className="text-sm text-gray-500 hover:text-gray-700 px-2 py-1 rounded-lg hover:bg-gray-100 transition" title="ไอเดียรายได้เพิ่ม">💡</button>
             <button onClick={() => setShowChangePass(true)} className="text-sm text-gray-500 hover:text-gray-700 px-2 py-1 rounded-lg hover:bg-gray-100 transition" title="ตั้งค่า">⚙️</button>
             <button onClick={logout} className="text-sm text-gray-500 hover:text-red-500 px-2 py-1 rounded-lg hover:bg-gray-100 transition">ออกจากระบบ</button>
           </div>
